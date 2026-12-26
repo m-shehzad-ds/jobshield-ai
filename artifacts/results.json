@@ -1,0 +1,31 @@
+{
+  "sha256": "59253295129d8b6a27607f9904f7d4ddf4dbb0ee35e079c7eb51b58b5e62bf60",
+  "missing": {
+    "title": 0,
+    "company_profile": 3308,
+    "description": 1,
+    "requirements": 2696,
+    "benefits": 7212
+  },
+  "conflicting_rows": 0,
+  "train": 12726,
+  "test": 3146,
+  "train_fraud": 592,
+  "test_fraud": 121,
+  "winner": "SVM 1",
+  "accuracy": 0.9901462174189447,
+  "precision": 0.9245283018867925,
+  "recall": 0.8099173553719008,
+  "f1": 0.8634361233480177,
+  "matrix": [
+    [
+      3017,
+      8
+    ],
+    [
+      23,
+      98
+    ]
+  ],
+  "AP": 0.8995335086758128
+}

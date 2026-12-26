@@ -1,0 +1,25 @@
+<style>
+:root{--js-ink:#0f172a;--js-dim:#40556a;--js-teal:#08786f;--js-line:#d7e3eb;--js-white:#fff}
+.stMainBlockContainer{max-width:78rem;padding-top:3.6rem;padding-bottom:2rem}
+section[data-testid="stSidebar"]{border-right:1px solid #d8e7ed}
+label,legend{line-height:1.4}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #08786f!important;outline-offset:3px}
+h1,h2,h3{overflow-wrap:anywhere;letter-spacing:-.02em}
+.js-brand{display:flex;gap:.65rem;align-items:center;font-weight:760;color:#0f2437;margin:.2rem 0 1.1rem}
+.js-brand img{width:2.4rem;height:2.4rem;display:block}
+.js-brand small{display:block;color:#40556a;font-weight:600;font-size:.72rem;letter-spacing:.09em;text-transform:uppercase}
+.js-hero{padding:clamp(1.1rem,4vw,3.15rem);border:1px solid #234458;border-radius:1.35rem;background:linear-gradient(133deg,#101e31,#123a49);color:#fff;box-shadow:0 .5rem 1.5rem #0c34481c}
+.js-hero .js-kicker{color:#a8f2ea;letter-spacing:.14em;text-transform:uppercase;font-size:.76rem;font-weight:740}
+.js-hero h1{font-size:clamp(2rem,5vw,3.8rem);line-height:1.04;margin:.54rem 0 .75rem;color:#fff;padding:0;max-width:16ch}
+.js-hero p{color:#e3eff6;max-width:53ch;margin:0;line-height:1.65;overflow-wrap:anywhere}
+.js-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.85rem;margin:.5rem 0 1.05rem}
+.js-card{background:#fff;border:1px solid var(--js-line);border-radius:.95rem;padding:1rem 1.05rem;min-width:0}
+.js-card strong{display:block;color:#174557;font-size:1.18rem;line-height:1.25}
+.js-card strong.js-stat{font-size:clamp(1.5rem,3vw,2.2rem)}
+.js-card b{display:block;color:var(--js-ink);font-size:.93rem;margin:.35rem 0 .2rem}
+.js-card p{color:var(--js-dim);font-size:.86rem;line-height:1.48;margin:0;overflow-wrap:anywhere}
+.js-scope,.js-footer{color:var(--js-dim);font-size:.82rem;line-height:1.55}
+.js-footer{border-top:1px solid var(--js-line);padding-top:.85rem;margin:2.1rem 0 .2rem}
+@media(max-width:480px){.js-hero{border-radius:1rem}.stMainBlockContainer{padding-left:.85rem;padding-right:.85rem}section[data-testid="stSidebar"]{max-width:calc(100vw - 38px)}}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>

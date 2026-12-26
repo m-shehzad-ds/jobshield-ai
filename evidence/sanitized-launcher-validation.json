@@ -1,0 +1,8 @@
+{
+  "launcher": "original preserved local launcher",
+  "address": "http://127.0.0.1:8501",
+  "home_http": 200,
+  "health_http": 200,
+  "health_body": "ok",
+  "browser_opened": false
+}

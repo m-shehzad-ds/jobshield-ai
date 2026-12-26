@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-label="JobShield shield">
+  <rect x="1" y="1" width="62" height="62" rx="17" fill="#0f2437"/>
+  <path d="M32 12 48 18v12c0 11-5.5 17-16 22-10.5-5-16-11-16-22V18z" fill="#0b746e" stroke="#abf0e6" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="m23.5 31 5.5 5.5 11-12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

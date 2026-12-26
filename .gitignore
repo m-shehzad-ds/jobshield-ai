@@ -1,8 +1,23 @@
-.env*
+# Local environments, output and private inputs
 .venv/
+.venv312/
+.venv312_backup/
 __pycache__/
+*.py[cod]
+.pytest_cache/
 .ipynb_checkpoints/
-data/
-model/
+.env*
 *.joblib
 *.pkl
+*.pickle
+*.zip
+*.pem
+*.key
+*.log
+data/*
+!data/sample_jobs.csv
+model/
+artifacts/predictions.csv
+artifacts/split.csv
+experiment*/
+jobshield-private-*/
